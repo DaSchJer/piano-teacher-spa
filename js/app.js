@@ -3,79 +3,124 @@ const content = {
         title: "Melody Piano Studio",
         langLabel: "Language",
         languages: { en: "English", he: "Hebrew", ru: "Russian" },
-        nav: { about: "About", philosophy: "Philosophy", contact: "Contact" },
+        nav: { about: "About", services: "Services", testimonials: "Stories", contact: "Contact" },
         hero: {
-            headline: "Master the Art of Piano",
-            subheadline: "Unlock your musical potential with personalized lessons for all ages and skill levels.",
-            cta: "Book Your First Lesson"
+            headline: "Find Your Rhythm, Find Yourself",
+            subheadline: "A mindful approach to piano mastery, blending technical precision with creative expression.",
+            cta: "Begin Your Journey"
         },
-        features: [
-            { title: "Personalized Approach", icon: "fa-user-music", text: "Customized lesson plans tailored to your individual goals and learning style." },
-            { title: "Classical & Modern", icon: "fa-music", text: "Explore a diverse repertoire from Bach and Beethoven to contemporary pop and jazz." },
-            { title: "Performance Opportunities", icon: "fa-star", text: "Regular recitals and masterclasses to build confidence and stage presence." }
+        services: [
+            { title: "Private Lessons", description: "One-on-one instruction tailored to your unique goals, whether you're a beginner or an advanced player.", icon: "fa-music" },
+            { title: "Music Theory", description: "Deepen your understanding of the language of music through comprehensive theory and composition workshops.", icon: "fa-book-open" },
+            { title: "Performance Coaching", description: "Build confidence and stage presence with specialized coaching for recitals, exams, and auditions.", icon: "fa-microphone-lines" }
+        ],
+        testimonials: [
+            { name: "Sarah J.", text: "Learning with Melody Studio has been a transformative experience. I've not only improved my playing but found a new source of joy.", role: "Adult Student" },
+            { name: "David M.", text: "The patience and expertise shown here are unmatched. My son looks forward to his lesson every single week.", role: "Parent" },
+            { name: "Elena R.", text: "A truly holistic approach to music education. I feel seen and heard as an artist.", role: "Advanced Student" }
         ],
         about: {
-            title: "Meet Your Teacher",
-            text: "Welcome! I am a passionate educator with over 10 years of experience guiding students on their musical journeys. Whether you are a complete beginner or an advanced player looking to refine your technique, I am here to help you find your unique voice at the keys."
+            title: "About Me",
+            subtitle: "Pianist. Educator. Mentor.",
+            text: "With over a decade of experience, I believe that learning piano is more than just hitting the right notes—it's about discovering your inner voice. My teaching philosophy is rooted in patience, mindfulness, and the joy of musical discovery. I hold a Master's degree in Piano Performance and have guided hundreds of students on their musical paths."
         },
         contact: {
-            title: "Start Your Journey",
-            text: "Ready to play? Contact me today to schedule a consultation.",
-            email: "teacher@piano.com",
-            button: "Send Message"
-        }
+            title: "Get in Touch",
+            text: "Ready to start your musical journey? Fill out the form below or connect with me on social media.",
+            form: {
+                name: "Name",
+                email: "Email",
+                message: "Message",
+                submit: "Send Message"
+            }
+        },
+        socials: [
+            { platform: "Instagram", url: "#", icon: "fa-instagram" },
+            { platform: "Facebook", url: "#", icon: "fa-facebook-f" },
+            { platform: "YouTube", url: "#", icon: "fa-youtube" }
+        ]
     },
     he: {
         title: "סטודיו למלודיה",
         langLabel: "שפה",
         languages: { en: "אנגלית", he: "עברית", ru: "רוסית" },
-        nav: { about: "אודות", philosophy: "פילוסופיה", contact: "צור קשר" },
+        nav: { about: "אודות", services: "שירותים", testimonials: "המלצות", contact: "צור קשר" },
         hero: {
-            headline: "האמנות שבנגינה",
-            subheadline: "גלו את הפוטנציאל המוזיקלי שלכם עם שיעורים מותאמים אישית לכל הגילאים והרמות.",
-            cta: "הזמינו שיעור ניסיון"
+            headline: "מצאו את הקצב שלכם",
+            subheadline: "גישה קשובה ללימוד פסנתר, המשלבת דיוק טכני עם ביטוי יצירתי.",
+            cta: "התחילו את המסע"
         },
-        features: [
-            { title: "גישה אישית", icon: "fa-user-music", text: "תכנית לימודים מותאמת אישית למטרות ולסגנון הלימוד הייחודי שלכם." },
-            { title: "קלאסי ומודרני", icon: "fa-music", text: "רפרטואר עשיר מבאך ובטהובן ועד פופ וג'אז עכשווי." },
-            { title: "הזדמנויות הופעה", icon: "fa-star", text: "רסיטלים וכיתות אמן לבניית ביטחון עצמי וניסיון בימתי." }
+        services: [
+            { title: "שיעורים פרטיים", description: "הוראה אישית המותאמת למטרות הייחודיות שלכם, בין אם אתם מתחילים או מתקדמים.", icon: "fa-music" },
+            { title: "תיאוריה מוזיקלית", description: "העמיקו את ההבנה שלכם בשפת המוזיקה באמצעות סדנאות תיאוריה והלחנה מקיפות.", icon: "fa-book-open" },
+            { title: "אימון להופעה", description: "בנו ביטחון ונוכחות בימתית עם אימון מיוחד לרסיטלים, מבחנים ואודישנים.", icon: "fa-microphone-lines" }
+        ],
+        testimonials: [
+            { name: "שרה ג.", text: "הלמידה בסטודיו מלודיה הייתה חוויה משנה חיים. לא רק שיפרתי את הנגינה אלא מצאתי מקור חדש לשמחה.", role: "תלמידה בוגרת" },
+            { name: "דוד מ.", text: "הסבלנות והמקצועיות כאן הן ללא תחרות. הבן שלי מחכה לשיעור שלו כל שבוע.", role: "הורה" },
+            { name: "ילנה ר.", text: "גישה הוליסטית אמיתית לחינוך מוזיקלי. אני מרגישה שרואים ושומעים אותי כאמנית.", role: "תלמידה מתקדמת" }
         ],
         about: {
-            title: "הכירו את המורה",
-            text: "ברוכים הבאים! אני מחנכת נלהבת עם מעל 10 שנות ניסיון בהובלת תלמידים במסעם המוזיקלי. בין אם אתם מתחילים או נגנים מתקדמים, אני כאן לעזור לכם למצוא את הקול הייחודי שלכם."
+            title: "אודותיי",
+            subtitle: "פסנתרנית. מחנכת. מנטורית.",
+            text: "עם מעל עשור של ניסיון, אני מאמינה שלימוד פסנתר הוא יותר מסתם ללחוץ על הקלידים הנכונים - זה גילוי הקול הפנימי שלכם. פילוסופיית ההוראה שלי מושרשת בסבלנות, קשיבות ושמחת הגילוי המוזיקלי. אני בעלת תואר שני בביצוע פסנתר והדרכתי מאות תלמידים בדרכם המוזיקלית."
         },
         contact: {
-            title: "התחילו את המסע",
-            text: "מוכנים לנגן? צרו קשר עוד היום לתיאום פגישת ייעוץ.",
-            email: "teacher@piano.com",
-            button: "שלח הודעה"
-        }
+            title: "צרו קשר",
+            text: "מוכנים להתחיל במסע המוזיקלי? מלאו את הטופס למטה או התחברו איתי ברשתות החברתיות.",
+            form: {
+                name: "שם",
+                email: "אימייל",
+                message: "הודעה",
+                submit: "שלח הודעה"
+            }
+        },
+        socials: [
+            { platform: "אינסטגרם", url: "#", icon: "fa-instagram" },
+            { platform: "פייסבוק", url: "#", icon: "fa-facebook-f" },
+            { platform: "יוטיוב", url: "#", icon: "fa-youtube" }
+        ]
     },
     ru: {
         title: "Студия Мелодия",
         langLabel: "Язык",
         languages: { en: "Английский", he: "Иврит", ru: "Русский" },
-        nav: { about: "Обо мне", philosophy: "Философия", contact: "Контакт" },
+        nav: { about: "Обо мне", services: "Услуги", testimonials: "Отзывы", contact: "Контакт" },
         hero: {
-            headline: "Мастерство игры на фортепиано",
-            subheadline: "Раскройте свой музыкальный потенциал с помощью индивидуальных уроков для всех возрастов.",
-            cta: "Записаться на урок"
+            headline: "Найдите свой ритм",
+            subheadline: "Осознанный подход к игре на фортепиано, сочетающий техническую точность с творческим самовыражением.",
+            cta: "Начать путешествие"
         },
-        features: [
-            { title: "Индивидуальный подход", icon: "fa-user-music", text: "Планы уроков, адаптированные к вашим целям и стилю обучения." },
-            { title: "Классика и современность", icon: "fa-music", text: "Разнообразный репертуар от Баха и Бетховена до поп-музыки и джаза." },
-            { title: "Выступления", icon: "fa-star", text: "Регулярные концерты и мастер-классы для развития уверенности на сцене." }
+        services: [
+            { title: "Частные уроки", description: "Индивидуальное обучение, адаптированное к вашим уникальным целям, будь вы новичок или продвинутый музыкант.", icon: "fa-music" },
+            { title: "Теория музыки", description: "Углубите свое понимание языка музыки с помощью комплексных семинаров по теории и композиции.", icon: "fa-book-open" },
+            { title: "Подготовка к сцене", description: "Развивайте уверенность и сценическое мастерство с помощью специальной подготовки к концертам и экзаменам.", icon: "fa-microphone-lines" }
+        ],
+        testimonials: [
+            { name: "Сара Дж.", text: "Обучение в студии Мелодия изменило мою жизнь. Я не только улучшила технику, но и нашла новый источник радости.", role: "Взрослый ученик" },
+            { name: "Давид М.", text: "Терпение и профессионализм здесь не имеют себе равных. Мой сын ждет урока каждую неделю.", role: "Родитель" },
+            { name: "Елена Р.", text: "По-настоящему целостный подход к музыкальному образованию. Я чувствую себя настоящим артистом.", role: "Продвинутый ученик" }
         ],
         about: {
-            title: "О преподавателе",
-            text: "Добро пожаловать! Я страстный педагог с более чем 10-летним опытом. Независимо от того, новичок вы или продвинутый пианист, я помогу вам найти свой уникальный стиль."
+            title: "Обо мне",
+            subtitle: "Пианист. Педагог. Наставник.",
+            text: "Имея более чем десятилетний опыт, я верю, что обучение игре на фортепиано — это больше, чем просто нажатие правильных клавиш. Это поиск своего внутреннего голоса. Моя философия преподавания основана на терпении, внимательности и радости музыкальных открытий. У меня степень магистра и сотни успешных учеников."
         },
         contact: {
-            title: "Начните свой путь",
-            text: "Готовы играть? Свяжитесь со мной сегодня, чтобы назначить консультацию.",
-            email: "teacher@piano.com",
-            button: "Отправить сообщение"
-        }
+            title: "Связаться",
+            text: "Готовы начать свой музыкальный путь? Заполните форму ниже или свяжитесь со мной в социальных сетях.",
+            form: {
+                name: "Имя",
+                email: "Email",
+                message: "Сообщение",
+                submit: "Отправить"
+            }
+        },
+        socials: [
+            { platform: "Instagram", url: "#", icon: "fa-instagram" },
+            { platform: "Facebook", url: "#", icon: "fa-facebook-f" },
+            { platform: "YouTube", url: "#", icon: "fa-youtube" }
+        ]
     }
 };
 
@@ -95,22 +140,22 @@ function setDirection() {
 
 function render() {
     setDirection();
-    const t = content[currentLang]; // shorthand for translation
+    const t = content[currentLang];
     
     const navbarBrand = document.querySelector('.navbar-brand');
     navbarBrand.textContent = t.title;
 
-    // Render Navbar Items (including Dropdown)
+    // Navbar Items
     const navItemsContainer = document.getElementById('nav-items');
     if (navItemsContainer) {
-        const currentLangName = t.languages[currentLang];
         navItemsContainer.innerHTML = `
-            <li class="nav-item"><a class="nav-link" href="#">${t.nav.about}</a></li>
-            <li class="nav-item"><a class="nav-link" href="#">${t.nav.philosophy}</a></li>
-            <li class="nav-item"><a class="nav-link" href="#">${t.nav.contact}</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">${t.nav.services}</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">${t.nav.about}</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">${t.nav.testimonials}</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">${t.nav.contact}</a></li>
             <li class="nav-item dropdown ms-lg-3">
                 <a class="nav-link dropdown-toggle btn btn-outline-light rounded-pill px-3" href="#" id="languageDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                    <i class="fa-solid fa-globe me-1"></i> ${currentLangName}
+                    <i class="fa-solid fa-globe me-1"></i> ${t.languages[currentLang]}
                 </a>
                 <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
                     <li><button class="dropdown-item ${currentLang === 'en' ? 'active' : ''}" onclick="changeLanguage('en')">English</button></li>
@@ -124,27 +169,37 @@ function render() {
     const app = document.getElementById('app');
     app.innerHTML = `
         <!-- Hero Section -->
-        <header class="hero-section text-center text-white d-flex align-items-center justify-content-center">
+        <header class="hero-section d-flex align-items-center justify-content-center text-center text-white">
             <div class="container position-relative z-2">
-                <h1 class="display-3 fw-bold mb-3 animate-fade-up">${t.hero.headline}</h1>
-                <p class="lead mb-4 animate-fade-up delay-1">${t.hero.subheadline}</p>
-                <button class="btn btn-primary btn-lg px-5 py-3 rounded-pill animate-fade-up delay-2 shadow-lg">${t.hero.cta}</button>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <h1 class="display-2 fw-bold mb-4 animate-fade-up">${t.hero.headline}</h1>
+                        <p class="lead mb-5 animate-fade-up delay-1 opacity-90">${t.hero.subheadline}</p>
+                        <a href="#contact" class="btn btn-primary btn-lg px-5 py-3 rounded-pill animate-fade-up delay-2 shadow-lg text-uppercase tracking-wide">${t.hero.cta}</a>
+                    </div>
+                </div>
             </div>
             <div class="hero-overlay"></div>
         </header>
 
-        <!-- Features Section -->
-        <section class="py-5 bg-light">
+        <!-- Services Section -->
+        <section id="services" class="py-6 bg-light">
             <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="section-title">${t.nav.services}</h2>
+                    <div class="separator mx-auto"></div>
+                </div>
                 <div class="row g-4">
-                    ${t.features.map((feature, index) => `
+                    ${t.services.map(service => `
                         <div class="col-md-4">
-                            <div class="feature-card text-center p-4 h-100 bg-white rounded-4 shadow-sm hover-lift">
-                                <div class="icon-wrapper mb-3 text-primary">
-                                    <i class="fa-solid ${feature.icon} fa-2x"></i>
+                            <div class="card service-card h-100 border-0 shadow-sm text-center p-4">
+                                <div class="card-body">
+                                    <div class="icon-circle mb-4 mx-auto">
+                                        <i class="fa-solid ${service.icon} fa-2x text-white"></i>
+                                    </div>
+                                    <h3 class="h4 card-title mb-3">${service.title}</h3>
+                                    <p class="card-text text-muted">${service.description}</p>
                                 </div>
-                                <h3 class="h5 fw-bold mb-3">${feature.title}</h3>
-                                <p class="text-muted">${feature.text}</p>
                             </div>
                         </div>
                     `).join('')}
@@ -153,36 +208,129 @@ function render() {
         </section>
 
         <!-- About Section -->
-        <section class="py-5">
+        <section id="about" class="py-6">
             <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-lg-5 mb-4 mb-lg-0 text-center">
-                        <div class="profile-image-container position-relative d-inline-block">
-                             <img src="assets/images/profile.svg" class="img-fluid rounded-circle shadow-lg profile-img" alt="Teacher Profile">
-                             <div class="decorative-circle"></div>
+                <div class="row align-items-center gy-5">
+                    <div class="col-lg-6">
+                        <div class="about-image-wrapper position-relative">
+                            <img src="assets/images/profile.svg" class="img-fluid rounded-3 shadow-lg about-img" alt="Teacher Profile">
+                            <div class="experience-badge shadow">
+                                <span class="h2 d-block fw-bold mb-0">10+</span>
+                                <span class="small text-uppercase">Years Exp.</span>
+                            </div>
                         </div>
                     </div>
-                    <div class="col-lg-7">
-                        <h2 class="display-5 fw-bold mb-4 text-dark">${t.about.title}</h2>
-                        <p class="lead text-secondary lh-lg">${t.about.text}</p>
+                    <div class="col-lg-6 ps-lg-5">
+                        <h2 class="display-5 fw-bold mb-2">${t.about.title}</h2>
+                        <p class="text-primary fw-bold mb-4 text-uppercase tracking-wide">${t.about.subtitle}</p>
+                        <p class="lead text-secondary mb-4 lh-lg">${t.about.text}</p>
+                        <img src="assets/images/signature_placeholder.svg" alt="Signature" class="opacity-50" style="height: 50px;">
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-6 bg-primary text-white position-relative overflow-hidden">
+            <div class="container position-relative z-2">
+                <div class="text-center mb-5">
+                    <h2 class="section-title text-white">${t.nav.testimonials}</h2>
+                    <div class="separator bg-white mx-auto"></div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                ${t.testimonials.map((item, index) => `
+                                    <div class="carousel-item ${index === 0 ? 'active' : ''}">
+                                        <div class="text-center px-5">
+                                            <i class="fa-solid fa-quote-left fa-3x opacity-25 mb-4"></i>
+                                            <figure>
+                                                <blockquote class="blockquote mb-4">
+                                                    <p class="fs-4 fst-italic lh-base">"${item.text}"</p>
+                                                </blockquote>
+                                                <figcaption class="blockquote-footer text-white-50 fs-6">
+                                                    <cite title="Source Title" class="text-white fw-bold">${item.name}</cite> - ${item.role}
+                                                </figcaption>
+                                            </figure>
+                                        </div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Decorative Background Elements -->
+             <i class="fa-solid fa-music position-absolute start-0 bottom-0 text-white opacity-10 fa-10x" style="transform: translate(-30%, 30%) rotate(15deg);"></i>
+        </section>
+
         <!-- Contact Section -->
-        <section class="py-5 bg-dark text-white contact-section">
-            <div class="container text-center">
-                <h2 class="display-5 fw-bold mb-3">${t.contact.title}</h2>
-                <p class="lead mb-5 opacity-75">${t.contact.text}</p>
-                <a href="mailto:${t.contact.email}" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill hover-fill">
-                    ${t.contact.button}
-                </a>
+        <section id="contact" class="py-6 bg-light">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 text-center mb-5">
+                        <h2 class="section-title">${t.contact.title}</h2>
+                        <p class="text-muted lead">${t.contact.text}</p>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="card border-0 shadow-lg overflow-hidden">
+                            <div class="card-body p-5">
+                                <form>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <div class="form-floating">
+                                                <input type="text" class="form-control" id="name" placeholder="${t.contact.form.name}">
+                                                <label for="name">${t.contact.form.name}</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-floating">
+                                                <input type="email" class="form-control" id="email" placeholder="${t.contact.form.email}">
+                                                <label for="email">${t.contact.form.email}</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="form-floating">
+                                                <textarea class="form-control" placeholder="${t.contact.form.message}" id="message" style="height: 150px"></textarea>
+                                                <label for="message">${t.contact.form.message}</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 text-center mt-4">
+                                            <button type="button" class="btn btn-primary btn-lg px-5 rounded-pill w-100 w-md-auto">${t.contact.form.submit}</button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="card-footer bg-white p-4 text-center border-top-0">
+                                <div class="d-flex justify-content-center gap-3">
+                                    ${t.socials.map(social => `
+                                        <a href="${social.url}" class="social-btn rounded-circle d-flex align-items-center justify-content-center text-decoration-none transition-all">
+                                            <i class="fa-brands ${social.icon}"></i>
+                                        </a>
+                                    `).join('')}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <footer class="py-4 text-center text-muted small">
-            &copy; ${new Date().getFullYear()} ${t.title}. All rights reserved.
+        <footer class="py-4 text-center text-muted small bg-dark border-top border-secondary">
+            <div class="container">
+                &copy; ${new Date().getFullYear()} ${t.title}. All rights reserved.
+            </div>
         </footer>
     `;
 }
