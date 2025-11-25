@@ -1,49 +1,163 @@
 :root {
-    --primary-color: #343a40;
-    --secondary-color: #f8f9fa;
-    --font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    /* Color Palette */
+    --primary-color: #1e293b; /* Slate 800 */
+    --accent-color: #d4af37; /* Gold */
+    --accent-hover: #b5952f;
+    --bg-light: #f8fafc;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+    
+    /* Fonts */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;
 }
 
 body {
-    font-family: var(--font-family);
-    background-color: #e9ecef; /* Lighter gray for better contrast */
-    background-image: url("data:image/svg+xml,%3Csvg width='6' height='6' viewBox='0 0 6 6' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%239C92AC' fill-opacity='0.1'%3E%3Cpath d='M5 0h1L0 6V5zM6 5v1H5z'/%3E%3C/g%3E%3C/svg%3E");
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+    overflow-x: hidden;
 }
 
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+}
+
+/* Navbar Overrides */
 .navbar {
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    background-color: rgba(30, 41, 59, 0.95) !important; /* Semi-transparent dark */
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    position: relative; /* Ensure stacking context */
+    z-index: 1000; /* Sit above hero section */
+}
+
+.navbar-brand {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--accent-color) !important;
+    font-weight: 700;
+    letter-spacing: 0.5px;
 }
 
 .nav-link {
-    color: rgba(255,255,255,0.75);
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
 }
 
-.nav-link:hover {
-    color: rgba(255,255,255,1);
+.nav-link:hover, .nav-link:focus {
+    color: var(--accent-color) !important;
 }
 
-#app {
-    padding-top: 40px;
-    padding-bottom: 40px;
+/* Hero Section */
+.hero-section {
+    position: relative;
+    height: 85vh; /* Full impact */
+    min-height: 600px;
+    background: radial-gradient(circle at top right, #2d3748, #1a202c);
+    overflow: hidden;
+    margin-top: -76px; /* Pull behind navbar */
+    padding-top: 76px;
 }
 
-.card {
-    border: none;
-    border-radius: 15px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-    transition: transform 0.2s;
+.hero-section::before {
+    /* Abstract piano key pattern suggestion via CSS gradients */
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: repeating-linear-gradient(
+        90deg,
+        rgba(255,255,255,0.03) 0px,
+        rgba(255,255,255,0.03) 1px,
+        transparent 1px,
+        transparent 40px
+    );
+    pointer-events: none;
 }
 
-.card:hover {
-    transform: translateY(-5px);
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(to bottom, rgba(26,32,44,0.6), rgba(26,32,44,0.9));
+    z-index: 1;
 }
 
-.card-title {
+/* Buttons */
+.btn-primary {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+    transform: translateY(-2px);
+}
+
+.btn-outline-light:hover {
+    background-color: #fff;
     color: var(--primary-color);
-    font-weight: bold;
 }
 
-.img-fluid {
-    border: 3px solid var(--primary-color);
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+/* Feature Cards */
+.feature-card {
+    border: 1px solid rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+
+.hover-lift:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08) !important;
+}
+
+.icon-wrapper i {
+    color: var(--accent-color);
+}
+
+/* About Section */
+.profile-image-container {
+    padding: 15px;
+}
+
+.profile-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border: 5px solid #fff;
+    position: relative;
+    z-index: 2;
+}
+
+.decorative-circle {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    border: 2px solid var(--accent-color);
+    opacity: 0.5;
+    z-index: 1;
+}
+
+/* Animations */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up {
+    animation: fadeUp 0.8s ease-out forwards;
+    opacity: 0; /* Start hidden */
+}
+
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
